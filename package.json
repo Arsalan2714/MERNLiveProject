@@ -1,0 +1,38 @@
+{
+  "name": "airbnb",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "concurrently \"npm run watch:css\" \"nodemon app.js\"",
+    "build:css": "tailwindcss -i ./public/styles/input.css -o ./public/styles/output.css",
+    "watch:css": "tailwindcss -i ./public/styles/input.css -o ./public/styles/output.css --watch"
+  },
+  "author": "Arsalan",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "@tailwindcss/cli": "^4.1.18",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.1",
+    "compression": "^1.8.1",
+    "connect-mongodb-session": "^5.0.0",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "express-validator": "^7.3.1",
+    "helmet": "^8.1.0",
+    "mongodb": "^7.0.0",
+    "mongoose": "^9.1.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.16.0",
+    "tailwindcss": "^4.1.18"
+  }
+}
